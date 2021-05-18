@@ -1,6 +1,6 @@
 Name:           libsass
 Version:        3.4.5
-Release:        5%{?dist}
+Release:        6%{?dist}
 Summary:        C/C++ port of the Sass CSS precompiler
 
 License:        MIT
@@ -67,6 +67,10 @@ find $RPM_BUILD_ROOT -name '*.la' -exec rm -f {} ';'
 
 
 %changelog
+* Tue Oct 20 2020 Tomas Popela <tpopela@redhat.com> - 3.4.5-6
+- Rebuild for the annobin fixes
+- Resolves: rhbz#1704058
+
 * Wed Feb 07 2018 Fedora Release Engineering <releng@fedoraproject.org> - 3.4.5-5
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
